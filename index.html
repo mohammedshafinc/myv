@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8d8eb">
+  <meta name="description" content="A very special Valentine question for Hiba, from Shafin.">
+  <title>For Hiba ❤️</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="background-hearts" aria-hidden="true">
+    <span>♥</span><span>♥</span><span>♥</span><span>♥</span><span>♥</span><span>♥</span>
+  </div>
+
+  <main class="app-shell" id="app">
+    <section class="panel proposal-screen" id="proposalScreen" aria-labelledby="proposalTitle">
+      <p class="eyebrow">A very important question</p>
+      <div class="hero-heart" aria-hidden="true">♥</div>
+      <h1 id="proposalTitle"><span>Hiba,</span> will you be my Valentine?</h1>
+      <p class="subtitle">One tiny question from Shafin, with a suspiciously obvious answer.</p>
+
+      <div class="actions" id="actionArea">
+        <button class="button button-yes" id="yesButton" type="button">
+          Yes, of course! <span aria-hidden="true">💗</span>
+        </button>
+        <button class="button button-no" id="noButton" type="button">No</button>
+      </div>
+      <p class="no-message" id="noMessage" aria-live="polite"></p>
+    </section>
+
+    <section class="panel scan-screen" id="scanScreen" aria-labelledby="scanTitle" aria-live="polite" hidden>
+      <p class="eyebrow">Totally scientific love analysis</p>
+      <div class="scanner-heart" aria-hidden="true">♥</div>
+      <h2 id="scanTitle">Checking Hiba + Shafin...</h2>
+      <p class="scan-status" id="scanStatus">Preparing the compatibility scanner</p>
+      <div class="progress-track" role="progressbar" aria-label="Compatibility progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progressTrack">
+        <div class="progress-fill" id="progressFill"></div>
+      </div>
+      <p class="progress-number"><span id="progressNumber">0</span>%</p>
+      <p class="scan-detail" id="scanDetail">This may detect extreme cuteness.</p>
+    </section>
+
+    <section class="panel celebration-screen" id="celebrationScreen" aria-labelledby="celebrationTitle" hidden>
+      <div class="heart-burst" aria-hidden="true"><span>♥</span><span>♥</span><span>♥</span></div>
+      <p class="eyebrow">Compatibility confirmed</p>
+      <h2 id="celebrationTitle">It’s a perfect match!</h2>
+      <p class="match-result">Hiba + Shafin = <strong>100% Valentine material</strong></p>
+
+      <article class="love-note">
+        <p class="note-greeting">Dear Hiba,</p>
+        <p>You are so cute that even this website couldn’t give you a working “No” button! Apparently, the only “No” in our world is the one still running around this page. <span aria-hidden="true">😄</span></p>
+        <p>From the moment you came into my life, you have had a special way of making everything feel brighter and more beautiful. Your smile can turn an ordinary day into my favorite day, and every conversation with you becomes a memory I want to keep.</p>
+        <p>I may joke around with an escaping button and a silly compatibility test, but my feelings for you are completely real. You are kind, wonderful, and more special to me than I can properly explain. Having you as my Valentine would make me the happiest and luckiest person in the world.</p>
+        <p>I promise to bring you smiles, unlimited care, lots of laughter, plenty of snacks, and just enough bad jokes to keep life interesting. This little website is only one funny way of telling you something my heart already knows: <strong>you are the person I choose, today and every day.</strong></p>
+        <p>So, Hiba, thank you for saying Yes—even if the website didn’t exactly give you another option! <span aria-hidden="true">❤️</span></p>
+        <p class="note-closing">Happy Valentine’s Day, my cutest Hiba!<br><span>With all my love,</span><br><strong>Shafin ❤️</strong></p>
+      </article>
+    </section>
+  </main>
+
+  <div class="confetti" id="confetti" aria-hidden="true"></div>
+  <noscript><p class="noscript">Please enable JavaScript—the shy “No” button needs it for the joke!</p></noscript>
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>
